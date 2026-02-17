@@ -1,0 +1,29 @@
+.DS_Store
+
+shoebox/cache/*
+composer.lock
+/vendor
+/.history
+.env
+.htaccess
+lace.json
+public/outsole
+shoebox/outsole/docs
+shoebox/logs/lace.log
+database.sqlite
+shoebox/metrics/metrics.json
+
+# IDE Files
+#-------------------------
+/nbproject/
+.idea/*
+
+## Sublime Text cache files
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+.phpunit.result.cache
+tests.zip
